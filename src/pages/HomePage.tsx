@@ -182,7 +182,10 @@ export const HomePage: React.FC = () => {
                     to="/books/the-quiet-advantage"
                     className="btn-orange-cta group inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-md px-6 text-[15px] font-semibold sm:min-h-[52px] sm:w-auto"
                   >
-                    <span>Explore Flagship Kit &mdash; $49</span>
+                    <span>
+                      Explore Flagship Kit &mdash; $10{' '}
+                      <span className="ml-1 text-[13px] line-through opacity-75">$49</span>
+                    </span>
                     <ArrowRight
                       className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1"
                       aria-hidden="true"

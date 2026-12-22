@@ -173,9 +173,9 @@ export const PRODUCTS: Product[] = [
       'Every diagram, worksheet, and script is engineered for immediate internal use: pick one workflow from Chapter 3 or Chapter 6, run it for 14 days, and measure the hours reclaimed inside the workbook before touching a second tool.',
     ],
     categories: ['Business & Ops'],
-    price: 49,
-    compareAtPrice: 79,
-    badge: 'Launch Edition',
+    price: 10,
+    compareAtPrice: 49,
+    badge: 'Limited Offer',
     formatLabel: '34-Page PDF + 5-Tab Excel/Sheets Workbook + DOCX/TXT Prompt Vault',
     formatItems: [
       'The-Quiet-Advantage-SMB-AI-Playbook.pdf (34 pages, US Letter)',

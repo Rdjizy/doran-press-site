@@ -19,7 +19,7 @@ export const STORE_CONFIG = {
  * the Demo Checkout Preview modal so local testing never hits a 404.
  */
 export const PAYHIP_KEYS = {
-  /** Flagship Paid Kit — $49 Launch Edition (https://payhip.com/b/b2fqv) */
+  /** Flagship Paid Kit — $10 Limited Offer (Reg. $49) (https://payhip.com/b/b2fqv) */
   'the-quiet-advantage': 'b2fqv',
 
   /** Free Lead Magnet — $0 2-Page PDF (https://payhip.com/b/dzcla) */

@@ -129,10 +129,10 @@ async function main() {
     const hasDigitalDownloadCopy = await dPage.getByText('Instant digital download').first().isVisible();
     console.log(`CHECK "Instant digital download" visible: ${hasDigitalDownloadCopy}`);
     if (!hasDigitalDownloadCopy) throw new Error('Expected copy "Instant digital download" not found!');
-    const quietPriceVisible = await dPage.getByText('$49').first().isVisible();
+    const quietPriceVisible = await dPage.getByText('$10').first().isVisible();
     const quietLiveBtnCount = await dPage.locator('a.payhip-buy-button[data-product="b2fqv"]').count();
     const quietDemoBtnCount = await dPage.locator('[data-checkout-mode="demo"]').count();
-    console.log(`CHECK Quiet Advantage: $49=${quietPriceVisible}, b2fqv=${quietLiveBtnCount}, demo=${quietDemoBtnCount}`);
+    console.log(`CHECK Quiet Advantage: $10=${quietPriceVisible}, b2fqv=${quietLiveBtnCount}, demo=${quietDemoBtnCount}`);
     if (!quietPriceVisible || quietLiveBtnCount < 1 || quietDemoBtnCount !== 0) {
       throw new Error('Quiet Advantage live Payhip wiring check failed!');
     }
